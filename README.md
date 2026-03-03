@@ -76,23 +76,28 @@ Your journey will take you through the wildness of the American Midwest and acro
 ```
 
 1. In the **main** module, one of the first lines of code is `const drovers = hireDrovers(cattleToDrive)`. Explain what the value of the `drovers` variable is when that line of code runs.
-   > Your answer here
+
+   > Taking the 50 drovers and randomly selecting 5 drover objects, inside the drover object are id first name last name gender age and these will be selected from the database js
+
 2. At the bottom of the main module, you will see the following code - `for (const drover of drovers)`. Explain what the values of both the `drover` and the `drovers` variables are.
-   > Your answer here
+   drovers is an array of 5 drover objects, and drover is a singular object from that array that iterates each time throughout the loop
+
 3. In the **journey** module, there is a `journeyMaker()` function. In that function, there is a variable named `areas` which will have the value of an object. Use your debugger to show what the value of each key is on that object. Use [Loom](https://www.loom.com) to record your session.
    > Your public Loom URL here
 4. Also in the **journey** module, there is the following code:
    ```js
    for (let forestNumber = 0; forestNumber < areas.forests; forestNumber++) {
-      journey.push("forest")
+     journey.push("forest");
    }
    ```
    Explain this code with your best vocabulary.
-   > Your answer here
+   > taking the amount of forests we want and looping the catergorzation by adding 'forest' to the journey list
 5. Explain the value of the `database` variable in the **database** module. Be as comprehensive as possible.
-   > Your answer here
+
+   > Database is what stores the data in this application, in this case it stores the list of all cattletypes and the list of all drovers
+
 6. In the **drovers** module, there is a `hireDrovers()` function. You will notice the following code on that line - `(herdSize)`. What is that defining, and where does it get its value?
-   > Your answer here
+   > (herdsize) is a placeholder for an input number, when paired with hiredrovers(cattletodrive), (herdsize) is given the value of cattletodrive and the function is able to tell how many cattle it must cover
 
 ## When You Are Done
 
